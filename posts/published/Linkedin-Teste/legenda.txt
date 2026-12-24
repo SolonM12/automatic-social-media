@@ -1,0 +1,15 @@
+É com muita alegria e satisfação que comemoro uma importante conquista: realizar minha primeira publicação automática utilizando meu próprio projeto de automação de redes sociais, desenvolvido em Python.
+
+E imagino que não haja melhor forma de comemorar o Primeiro post automatico senão com o SEGUNDO post automático, que é exatamente este!
+
+É muito gratificante, ver uma ideia sair do papel e se transformar em algo funcional, é uma das partes mais inspiradoras do desenvolvimento de software.
+
+Ainda há muito chão pela frente: novas integrações, funcionalidades, melhorias e, principalmente, muito conhecimento para adquirir. Mas esse é só o começo!
+
+Para quem quiser acompanhar a construção do projeto, explorar o código ou acompanhar as próximas atualizações, deixo aqui o repositório no GitHub:
+
+🔗 Repositório: https://github.com/SolonM12/automatic-social-media
+
+Seguimos construindo, aprendendo e transformando ideias em código. 💻
+
+#Python #DesenvolvimentoDeSoftware #Automação #APIs #Backend #Programação #GitHub #SoftwareDevelopment #OpenSource

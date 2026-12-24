@@ -16,4 +16,4 @@ def publicado(rede_social,post,status):
         shutil.move(post_agendado,pasta_publicados)
         print("O post foi movido para publicado com sucesso")
 
-publicado('instagram','teste','sucesso')
+publicado('linkedin','Linkedin-Teste','sucesso')
